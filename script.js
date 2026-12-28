@@ -61,7 +61,8 @@ const zeros = {
 		"Real Lag Values (traditional-style)": { a: 0, v: 0 },
 		"Real Lag Values (av/input-style)": { a: 0, v: 0, typeAVComp: true },
 		"Guitar Hero II (Vanilla)": { a: -16, v: 11, typeComp: true },
-		"Guitar Hero II (Calibration Fix)": { a: -16, v: 11 }
+		"Guitar Hero II (Calibration Fix)": { a: -16, v: 11 },
+		"Guitar Hero 5": { a: -16, v: 29 }
 	},
 	"PS3": {
 		"Real Lag Values (traditional-style)": { a: 0, v: 0 },
