@@ -60,9 +60,11 @@ const zeros = {
 	"PS2": {
 		"Real Lag Values (traditional-style)": { a: 0, v: 0 },
 		"Real Lag Values (av/input-style)": { a: 0, v: 0, typeAVComp: true },
-		"Guitar Hero II (Vanilla)": { a: -16, v: 11, typeComp: true },
-		"Guitar Hero II (Calibration Fix)": { a: -16, v: 11 },
-		"Guitar Hero 5": { a: -16, v: 29 }
+		"Guitar Hero II/80s (Vanilla)": { a: -16, v: 11, typeComp: true },
+		"Guitar Hero II/80s (Calibration Fix)": { a: -16, v: 11 },
+		"Guitar Hero III: Legends of Rock": { a: 17, v: 36, typeComp: true },
+		"Guitar Hero: Aerosmith": { a: -19, v: 34 },
+		"Guitar Hero World Tour - Band Hero": { a: -16, v: 29 }
 	},
 	"PS3": {
 		"Real Lag Values (traditional-style)": { a: 0, v: 0 },
